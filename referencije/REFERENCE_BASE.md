@@ -295,6 +295,35 @@ Status: ✅ provjereno (izvor/datoteka/DOI) · ☑ kanonsko djelo (bibliografski
   **Brojke i njihova vrsta:** sve u `data/fakti.csv` (vrsta *mjereno* za broj odgovora; udjeli uz
   gornju ogradu), ključevi `dec_*`.
 
+## Q. Autonomni agenti, samokorigiranje, multimodalnost i obrazovanje (dodano 25. 11. 2026.)
+
+*(Autori, naslov, godina, arXiv ID i DOI provjereni 25. 11. 2026. preko arXiv API-ja i Crossref API-ja. Oznake recenziranih konferencija/časopisa navedene su za kanonske radove; radovi označeni „arXiv preprint" nisu recenzirani.)*
+
+### Q.1 Agentičko razmišljanje i samokorigiranje
+
+- **Wei, J. et al. (2022).** Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. NeurIPS 2022. arXiv:2201.11903. → pogl. 11.1 ✅
+- **Yao, S. et al. (2023).** ReAct: Synergizing Reasoning and Acting in Language Models. ICLR 2023. arXiv:2210.03629. → pogl. 12 ✅
+- **Shinn, N. et al. (2023).** Reflexion: Language Agents with Verbal Reinforcement Learning. NeurIPS 2023. arXiv:2303.11366. → pogl. 11.3, 12 ✅
+- **Madaan, A. et al. (2023).** Self-Refine: Iterative Refinement with Self-Feedback. NeurIPS 2023. arXiv:2303.17651. → pogl. 11.3 ✅
+- **Xi, Z. et al. (2023).** The Rise and Potential of Large Language Model Based Agents: A Survey. arXiv:2309.07864 (arXiv preprint). → pogl. 12, 14 ✅
+- **OpenAI (2024).** OpenAI o1 System Card. arXiv:2412.16720 (tehnički izvještaj). → pogl. 11.1 ✅
+- *Napomena:* **DeepSeek-R1** je već u bazi (sekcija G, Nature verzija, DOI 10.1038/s41586-025-09422-z) — ne duplicira se.
+
+### Q.2 Multimodalni modeli i digitalna humanistika
+
+- **Radford, A. et al. (2021).** Learning Transferable Visual Models From Natural Language Supervision (CLIP). ICML 2021. arXiv:2103.00020. → pogl. 4.1, 9 ✅
+- **Liu, H., Li, C., Wu, Q. & Lee, Y. J. (2023).** Visual Instruction Tuning (LLaVA). NeurIPS 2023 (Oral). arXiv:2304.08485. → pogl. 4.1, 9 ✅
+- **Assael, Y., Sommerschield, T., Shillingford, B., Bordbar, M., Pavlopoulos, J., Chatzipanagiotou, M., Androutsopoulos, I., Prag, J. & de Freitas, N. (2022).** Restoring and attributing ancient texts using deep neural networks. *Nature* **603: 280–283.** DOI **10.1038/s41586-022-04448-z**. → pogl. 4.1 ✅
+- **Koch, P. et al. (2023).** A tailored Handwritten-Text-Recognition System for Medieval Latin. arXiv:2308.09368 (arXiv preprint). → pogl. 4.1 ✅
+
+### Q.3 Tutoring agenti i obrazovanje
+
+- **Bloom, B. S. (1984).** The 2 sigma problem: The search for methods of group instruction as effective as one-to-one tutoring. *Educational Researcher* **13(6): 4–16.** DOI **10.3102/0013189X013006004**. → pogl. 13, 16 ✅
+- **VanLehn, K. (2011).** The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. *Educational Psychologist* **46(4): 197–221.** DOI **10.1080/00461520.2011.611369**. → pogl. 13, 16 ✅
+- **Xu, H., Gan, W., Qi, Z., Wu, J. & Yu, P. S. (2024).** Large Language Models for Education: A Survey. arXiv:2405.13001 (arXiv preprint). → pogl. 13, 16 ✅
+- **Gan, W., Qi, Z., Wu, J. & Lin, J. C.-W. (2023).** Large Language Models in Education: Vision and Opportunities. arXiv:2311.13160 (arXiv preprint). → pogl. 13, 16 ✅
+- **Maurya, K. K. & Kochmar, E. (2025).** Pedagogy-driven Evaluation of Generative AI-powered Intelligent Tutoring Systems. arXiv:2510.22581 (arXiv preprint). → pogl. 13, 16 ✅
+
 ## K. NEPOTVRĐENO — ne citirati dok se ne provjeri
 - ✅ RIJEŠENO (17. 9. 2026.): mreža *strah* (125 leksema) objavljena je u **Ban Kirigin & Perak 2020** (*Rasprave* 46(2): 957–996) i **Perak 2014** (disertacija); vidi `data/README.md`.
 - ❓ Brojevi projekata: STUDIA · DEMOKRACIJA · FORMALS · Erasmus+ AI4LANG
