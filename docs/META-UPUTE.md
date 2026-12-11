@@ -4,7 +4,7 @@
 
 *Svaka uputa ima provjeru: `provjera` se pokreće, a `ocekivano` mora se pojaviti u izlazu. Ako uputa nema provjeru, nije meta-uputa nego želja.*
 
-**Stanje provjere:** 24/28 prolazi.
+**Stanje provjere:** 28/28 prolazi.
 
 | id | vrsta | pravilo | status |
 |---|---|---|---|
