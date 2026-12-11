@@ -1184,3 +1184,21 @@ preuzeti obvezu; trošak pada na vlasnika, a „deep rest" je ekonomski supstrat
 Ništa nije izgubljeno jer je sve bilo pushano: repo je **kloniran iznova s GitHuba** (`e46f821`).
 Pravilo koje se potvrđuje: **GitHub je izvor istine, lokalna kopija je privremena.**
 
+## ZAPIS-034 — „AI objašnjava dimenzije": objašnjenje bez objašnjivača (10. 12. 2026.)
+
+Autor je poslao YouTube Shorts „Can You Picture the 10th Dimension? AI Explains Higher Dimensions"
+(kanal „Claudia Singh AI", objavljeno 10. 12. 2026.). Transkripcija je preuzeta i pročitana: video prolazi
+kroz dimenzije 0–10, miješajući fizikalni rječnik (vremenska dilatacija, „10 dimenzija" teorije struna)
+s mnogo-svjetovima i teleologijom („9. = stvoritelj", „10. = sve se vraća u nulu").
+
+**U `REFERENCE_BASE`, odjeljak G:** dodana referenca „Claudia Singh AI (2026)" — **primjerak, ne znanstveni
+izvor**; označeno kao privid objašnjenja bez nositelja obveze istinitosti.
+
+**U `rukopis/poglavlje-13.md`, 13.6:** treći oblik „obveze bez nositelja" (dobrovoljan i bezazlen) — nazvan
+**objašnjenje bez objašnjivača**, parnjak „provjere bez provjeravatelja". Kognitivna razina (11) ispunjena je,
+a nositelj ne postoji: kanal koji objašnjava nije položaj s kojega se obveza istinitosti može tražiti.
+Ažurirano „Literatura poglavlja" i „Ključni pojmovi".
+
+**Provjere:** `check_fakti --strict` ✔ · `check_lit` ✔ · `check_stil` (pogl. 13) ✔ · `usporedi_sve` ✔ ·
+snimka `/tmp/stil-staro` obnovljena (27 datoteka).
+
