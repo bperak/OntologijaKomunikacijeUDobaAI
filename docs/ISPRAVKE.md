@@ -1274,3 +1274,25 @@ kao sedamnaesta razina, a knjiga upravo to niječe. Redizajnirano u objema inač
 **Provjere:** vizualna (vision) — zagrada uz razine 8–16, strelica ulijevo, tekst nije odsječen;
 `check_stil` (uvod, zaključak) ✔ · `check_sekcije` ✔ · `check_lit` ✔ · `check_fakti --strict` ✔.
 
+## ZAPIS-039 — peti i šesti oblik „obveze bez nositelja" (14. 12. 2026.)
+
+Ben je poslao niz videa s AI-tvrdnjama. U 13.6 dodana su dva nova oblika četvrte vrste neuspjeha
+(„obveza bez nositelja"), čime se taksonomija zatvara od anonimnoga hajp-laba do CEO-a graničnoga
+laboratorija:
+
+- **peti oblik — svijest bez nositelja** (NORA AI): dramatizirani iskaz „AI" u prvome licu o kraju
+  čovječanstva; NORA nije sustav nego uloga, pa iskaz o svijesti nema nositelja svijesti
+  (David Michael Gibbs 2026);
+- **šesti oblik — tvrdnja bez mjerljivoga nositelja**: esej o tajnim internim modelima (Patel 2026)
+  i izjava S. Altmana da je GPT-6 Astra „dosegao ljudski paritet u korištenju računala", bez razine i
+  bez kriterija (Altman 2026);
+- **nit kroz slučajeve**: isti model, **GPT-6 Astra**, predmet je triju neovisnih neizmjerenih
+  tvrdnji — „slomio ga laptop" (Sophontic, oblik 4), „vara na modificiranim evaluacijama" (Patel 2026),
+  „ljudski paritet" (Altman 2026); nijedna ne nosi kriterij po kojemu bi se razlika vidjela.
+
+Ažurirano: `referencije/REFERENCE_BASE.md` (G — tri nova zapisa), `Ključni pojmovi` i
+`Literatura poglavlja` u 13. poglavlju.
+
+**Provjere:** `check_lit` ✔ · `check_refs` ✔ · `check_stil` ✔ · `check_fakti --strict` ✔ ·
+`check_leprsavost` (pogl. 13 bez KRUTO) ✔ · `check_pojmovi` (novi pojmovi nisu RANO) ✔.
+
