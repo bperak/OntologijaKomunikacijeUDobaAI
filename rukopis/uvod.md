@@ -4,6 +4,8 @@
 
 ---
 
+![Slika U.1 — ljestvica šesnaest razina OMLCC: tri domene i mjesto novoga entiteta](../figure/fig_omlcc16.png)
+
 ## Pitanje koje se postavlja svakoga dana, a rijetko dobiva odgovor
 
 Svakodnevni razgovor s jezičnim modelom ostavlja dva usporedna dojma. Prvi je dojam obavljenog posla: tekst je napisan, sažetak je točan, kod se pokreće. Drugi je dojam da je nešto izostalo — odgovor je stigao prije pitanja, potvrda bez provjere, suglasnost bez obveze. Oba dojma vjerno opisuju iskustvo, i tu počinje nevolja: o njima se raspravlja kao o ukusu, a odluke koje iz njih slijede traže nalaz.

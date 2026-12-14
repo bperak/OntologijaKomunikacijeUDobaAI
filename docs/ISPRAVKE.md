@@ -1222,3 +1222,21 @@ parametara, procjena — tvrdnja izvora).
 
 **Provjere:** `check_fakti --strict` ✔ · `check_lit` ✔ · `check_stil` (pogl. 13) ✔.
 
+## ZAPIS-036 — kanonska slika ljestvice u uvod i zaključak (14. 12. 2026.)
+
+Pregled rukopisa (smislenost, cjelovitost, estetika) pokazao je jednu stvarnu rupu: legibilnost —
+šest datoteka bez dijagrama (uvod, predgovor, zaključak, poglavlja 5, 15, 16), a kanonska slika
+ljestvice (`fig_omlcc16.png`) bila je ugrađena samo jednom (poglavlje 2).
+
+**Učinjeno:** kanonska slika `fig_omlcc16.png` (ljestvica šesnaest razina OMLCC) postavljena na
+početak **uvoda** (Slika U.1) i **zaključka** (Slika Z.1) — prema pravilu iz skilla
+`prose-measure-gates` (§7, pravilo 2: kanonska slika ponovljena na početku uvoda i u zaključku, da
+čitatelj uvijek ima istu kartu).
+
+**Provjere:** `check_stil` (uvod, zaključak) ✔ · `check_sekcije` (0/0/0 za oba) ✔ · `check_lit` ✔ ·
+`check_fakti --strict` ✔.
+
+**Ostaje (sljedeći korak):** kanonska slika na početku svakoga dijela + dijagram za poglavlja bez
+slika (5, 15, 16) i tablično najgušća (4, 11, 2, 13). Napomena: slika je na engleskome — po potrebi
+prevodi se na hrvatski.
+
