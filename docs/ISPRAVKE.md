@@ -1257,3 +1257,20 @@ opis ispod Slike 2.1 izričito navodi engleske natpise.
 **Provjere:** vizualna (vision) — dijakritici ispravni, nema preklapanja ni artefakata; `check_stil`
 (uvod, zaključak) ✔.
 
+## ZAPIS-038 — novi entitet preinačen: zagrada uz razine 8–16, ne okvir iznad (14. 12. 2026.)
+
+Ben: „Nije jasno — zašto je novi entitet iscrtan izvan sustava." Točno: okvir iznad ljestvice čitao se
+kao sedamnaesta razina, a knjiga upravo to niječe. Redizajnirano u objema inačicama (`fig_omlcc16.py`,
+`fig_omlcc16_hr.py`):
+
+- novi entitet sada je **okomiti isprekidani okvir s desne strane** koji OBUHVAĆA razine 8–16, sa
+  strelicom ulijevo (u ljestvicu);
+- panel nosi: „NOVI ENTITET U SUSTAVU — ne nova razina", „jezični model, suprisutan s ljudima",
+  „suradnik — sukomunikator", „potencijalni suparnik za resurse" i ključno „sudjeluje u razinama 8–16";
+- engleska inačica u 2. poglavlju (Slika 2.1) preinačena jednako, a opis ispod slike usklađen
+  („U gornjem okviru…" → „S desne strane isprekidani okvir…");
+- natpisi Slike U.1 i Z.1 prošireni tako da imenuju ulazak u razine 8–16.
+
+**Provjere:** vizualna (vision) — zagrada uz razine 8–16, strelica ulijevo, tekst nije odsječen;
+`check_stil` (uvod, zaključak) ✔ · `check_sekcije` ✔ · `check_lit` ✔ · `check_fakti --strict` ✔.
+
