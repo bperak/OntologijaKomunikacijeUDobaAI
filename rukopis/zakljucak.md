@@ -4,7 +4,7 @@
 
 ---
 
-![Slika Z.1 — ljestvica šesnaest razina OMLCC: karta cijele knjige](../figure/fig_omlcc16.png)
+![Slika Z.1 — ljestvica šesnaest razina OMLCC: karta cijele knjige](../figure/fig_omlcc16_hr.png)
 
 ## Zašto zaključak nije zbroj sažetaka
 

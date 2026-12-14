@@ -4,7 +4,7 @@
 
 ---
 
-![Slika U.1 — ljestvica šesnaest razina OMLCC: tri domene i mjesto novoga entiteta](../figure/fig_omlcc16.png)
+![Slika U.1 — ljestvica šesnaest razina OMLCC: tri domene i mjesto novoga entiteta](../figure/fig_omlcc16_hr.png)
 
 ## Pitanje koje se postavlja svakoga dana, a rijetko dobiva odgovor
 

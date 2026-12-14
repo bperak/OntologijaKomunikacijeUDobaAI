@@ -1240,3 +1240,20 @@ početak **uvoda** (Slika U.1) i **zaključka** (Slika Z.1) — prema pravilu iz
 slika (5, 15, 16) i tablično najgušća (4, 11, 2, 13). Napomena: slika je na engleskome — po potrebi
 prevodi se na hrvatski.
 
+## ZAPIS-037 — hrvatska inačica kanonske ljestvice (fig_omlcc16_hr) (14. 12. 2026.)
+
+Na zahtjev („napravi i hrvatsku verziju") izrađena je hrvatska inačica cjelovite ljestvice šesnaest
+razina: `figure/fig_omlcc16_hr.png`, iz skripte `figure/izvori/skripte/fig_omlcc16_hr.py`.
+
+**Odluke:** hrvatski naziv razine primaran je (podebljan), a kanonski engleski naziv zadržan je kao
+sekundarna (sitna, prigušena) oznaka radi preslike na tekst knjige, u kojemu razine stoje pod
+engleskim imenom (Existence, SocCommunication itd.). Nazivi i relacijske sheme preuzeti iz tablice
+2.3 i odjeljaka 2.2.1–2.2.3; naslov, okvir „novi entitet", legenda i podnožje prevedeni.
+
+**Ugrađeno:** uvod (Slika U.1) i zaključak (Slika Z.1) sada koriste hrvatsku inačicu. Poglavlje 2
+(Slika 2.1) zadržava englesku inačicu jer se u njemu okvir uvodi s engleskim nazivima razina, a
+opis ispod Slike 2.1 izričito navodi engleske natpise.
+
+**Provjere:** vizualna (vision) — dijakritici ispravni, nema preklapanja ni artefakata; `check_stil`
+(uvod, zaključak) ✔.
+
