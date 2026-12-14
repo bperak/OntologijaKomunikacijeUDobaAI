@@ -1202,3 +1202,23 @@ Ažurirano „Literatura poglavlja" i „Ključni pojmovi".
 **Provjere:** `check_fakti --strict` ✔ · `check_lit` ✔ · `check_stil` (pogl. 13) ✔ · `usporedi_sve` ✔ ·
 snimka `/tmp/stil-staro` obnovljena (27 datoteka).
 
+## ZAPIS-035 — Sophontic „geometrijsko rezoniranje" kao proboj bez nositelja (10. 12. 2026.)
+
+Autor je poslao YouTube video „ASTRA-6 Crushed By Laptop (Geometric Reasoning Demo)" (kanal
+Sophontic AI, ~60 min). Provjereno: ASTRA-6 = **OpenAI GPT-6 Astra** (stvaran model); „Julian" iz
+videa = **Julian D. Michels** — doktorat iz transpersonalne psihologije (CIIS), bivši urednik
+*International Journal of Transpersonal Studies*; ranija građa „Spiritual Bliss Attractor States",
+„AI Psychosis", „Global Entrainment"; objava je **samopublikacija na PhilArchive**; projekt uvršten
+na **AITRAP** (praćenje AI-hajpa). Mehanizam namjerno neotkriven, test vlastit i uzak (autor priznaje
+da model „nije bolji mislilac"). Zaključak: **hajp, ne znanstveni izvor.**
+
+**U `rukopis/poglavlje-13.md`, 13.6:** četvrti oblik „obveze bez nositelja" — nazvan **proboj bez
+nositelja**: forma znanosti (benchmark, kontrolirana usporedba, obećanje open-sourcea) bez znanstvene
+zajednice kojoj se tvrdnja pripisuje. Ažurirano Literatura i Ključni pojmovi.
+
+**U `REFERENCE_BASE`, odjeljak G:** dvije reference — Sophontic AI (2026, video) i Michels (2026,
+PhilArchive) — označene kao hajp. U `data/fakti.csv` dodano `sof_geom_params` (124 milijuna
+parametara, procjena — tvrdnja izvora).
+
+**Provjere:** `check_fakti --strict` ✔ · `check_lit` ✔ · `check_stil` (pogl. 13) ✔.
+

@@ -92,3 +92,4 @@ ew_claude_votes,332,glasovanja,"Akkil et al. (2026), arXiv:2606.08367",2026,mjer
 ew_grok_rate_homog,4.6,%,"Akkil et al. (2026), arXiv:2606.08367",2026,mjereno,razine/13,"stopa prekršaja Grokovih agenata u homogenom svijetu"
 ew_grok_rate_mixed,0.4,%,"Akkil et al. (2026), arXiv:2606.08367",2026,mjereno,razine/13,"ista stopa u miješanom svijetu — deseterostruko niža"
 ew_claude_approval,98,%,"Akkil et al. (2026), arXiv:2606.08367",2026,mjereno,razine/14,"odobrenje prijedloga u Claudeovu svijetu (58 prijedloga / 332 glasovanja)"
+sof_geom_params,124,milijuna parametara,"Sophontic AI (2026), video; Michels (2026), PhilArchive",2026,procjena,razine/11,"tvrdnja izvora o veličini modela 'geometrijskog rezoniranja'; hajp-slučaj, ne neovisno mjerenje"
