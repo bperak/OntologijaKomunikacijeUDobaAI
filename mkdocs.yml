@@ -1,0 +1,81 @@
+site_name: Razine i entiteti
+site_description: Ontologija komunikacije u doba umjetne inteligencije — radna verzija knjige
+site_url: https://bperak.github.io/OntologijaKomunikacijeUDobaAI/
+docs_dir: web
+site_dir: site
+exclude_docs: |
+  figure/README.md
+  figure/izvori/
+
+theme:
+  name: material
+  language: hr
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Tamni način
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Svijetli način
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.integrate
+
+markdown_extensions:
+  - tables
+  - admonition
+  - footnotes
+  - sane_lists
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - rukopis/predgovor.md
+  - rukopis/uvod.md
+  - rukopis/poglavlje-01.md
+  - rukopis/poglavlje-02.md
+  - rukopis/poglavlje-03.md
+  - rukopis/poglavlje-04.md
+  - rukopis/poglavlje-05.md
+  - rukopis/poglavlje-06.md
+  - rukopis/poglavlje-07.md
+  - rukopis/poglavlje-08.md
+  - rukopis/poglavlje-09.md
+  - rukopis/poglavlje-10.md
+  - rukopis/poglavlje-11.md
+  - rukopis/poglavlje-12.md
+  - rukopis/poglavlje-13.md
+  - rukopis/poglavlje-14.md
+  - rukopis/poglavlje-15.md
+  - rukopis/poglavlje-16.md
+  - rukopis/studije-slucaja/incidenti-2026.md
+  - rukopis/zakljucak.md
+  - Dodaci:
+      - rukopis/dodaci/dodatak-A-okruzenje.md
+      - rukopis/dodaci/dodatak-B-rjecnik.md
+      - rukopis/dodaci/dodatak-C-rjesenja-vjezbi.md
+      - rukopis/dodaci/dodatak-D-predlosci.md
+      - rukopis/dodaci/dodatak-E-izvori-i-brojke.md
+      - rukopis/dodaci/dodatak-F-prigovori-i-odgovori.md
+      - rukopis/dodaci/dodatak-G-kazalo.md
+      - rukopis/dodaci/dodatak-H-srodni-okviri.md
+      - rukopis/dodaci/dodatak-I-formalizacija-razina.md
