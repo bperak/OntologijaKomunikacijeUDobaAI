@@ -1296,3 +1296,22 @@ Ažurirano: `referencije/REFERENCE_BASE.md` (G — tri nova zapisa), `Ključni p
 **Provjere:** `check_lit` ✔ · `check_refs` ✔ · `check_stil` ✔ · `check_fakti --strict` ✔ ·
 `check_leprsavost` (pogl. 13 bez KRUTO) ✔ · `check_pojmovi` (novi pojmovi nisu RANO) ✔.
 
+## ZAPIS-040 — životinjska vokalizacija kao provjera razine 12/14 (29. 12. 2026.)
+
+Ben je poslao video „AI is cracking secret animal languages" (Ole Lehmann). Iza njega stoji pravo
+znanstveno istraživanje — **Pardo et al. 2024** (*Nature Ecology & Evolution*) o slonovskim
+„pozivima nalik imenu". U 7.5 dodan odlomak koji taj slučaj rabi kao provjeru razlike između
+adresiranja (uvjet 1) i prepoznate namjere (uvjet 2):
+
+- slonovski „poziv nalik imenu" = dokaz **adresiranja** i stabilne oznake pojedinca → **društveni
+  identitet** (razina 12);
+- **nije** dokaz **prepoznate namjere** (uvjet 2) → nije komunikacija (razina 14);
+- popularni prikazi oprez preskaču („imena", „razgovor sa životinjama") — ista inflacija razine koju
+  knjiga tretira i kod modela;
+- pouka: granica je u mehanizmu, ne u ishodu — slon koji dođe na vlastiti poziv jest ishod.
+
+Ažurirano: `REFERENCE_BASE.md` (G — Pardo et al. 2024, DOI verificiran preko Crossrefa), odlomak u
+7.5, `Literatura poglavlja` 7.
+
+**Provjere:** `check_lit` ✔ · `check_refs` ✔ · `check_stil` (pogl. 7) ✔ · `check_fakti --strict` ✔.
+

@@ -126,6 +126,8 @@ U drugome smjeru, uvjete nije moguće svesti na manje mjesta jer se **svaki par 
 
 Popis je time i **otvoren za reviziju**, ali pod uvjetom: kandidat koji se ne može svesti na jedno od pet mjesta mora pokazati **novi tip relacije** i novi tip svojstva s vlastitom mjerom. Ako to ne pokaže, ne dodaje se šesti uvjet; priznaje se da je razlika stilistička. To je isti kriterij po kojemu se u drugom poglavlju odlučuje o broju razina (→ pogl. 2.4), i isti kriterij po kojemu se u četvrtom dijelu odbija uvođenje nove razine za modele. Kriterij je isti u obama smjerovima.
 
+Ta razlika između adresiranja i namjere vidi se i na građi u kojoj nema ni modela ni čitatelja — na životinjskoj vokalizaciji. Kad su istraživači strojnim učenjem i povratnim puštanjem snimki pokazali da se slonovi različito odazivaju na poziv upućen njima nego na poziv upućen drugome, nalaz su — oprezno — nazvali „pozivima nalik imenu", a ne „imenima" ni „razgovorom" (Pardo et al. 2024). Popularni prikazi taj oprez preskaču i govore o „imenima" i „razgovoru sa životinjama". Razlika nije u pristojnosti, nego u razini. Odazivanje na pojedinačnu oznaku pokazuje **adresiranje** (uvjet 1) i stabilnu oznaku pojedinca, dakle **društveni identitet** (razina 12). Ne pokazuje **prepoznatu namjeru** (uvjet 2), koja bi bila komunikacija (razina 14). Slon koji dođe na vlastiti poziv jest ishod. Mehanizam po kojemu onaj koji poziva želi biti prepoznat iz toga ishoda ne slijedi.
+
 ### Pet uvjeta na primjeru koji spaja ljude i modele
 
 Uzmimo isječak razgovora u kojem čovjek traži od sustava: *„Molim te, sastavi popis izvora koji si upotrijebio."*
@@ -250,4 +252,4 @@ Sljedeće što treba pokazati jest kako se shema primjenjuje na stvarnome materi
 
 ### Literatura poglavlja
 
-Clark 1996 · Clark & Chalmers 1998 · Firth 1957 · Gilbert 1990 · Goldberg 2006 · Grice 1957 · Grice 1975 · Harris, R. 1981 · Harris, Z. 1954 · Hopper 1987 · Hutchins 1995 · Mahowald et al. 2024 · Mitchell & Krakauer 2023 · Perak 2017a · Perak 2017b · Schaeffer et al. 2023 · Searle 1995 · Searle 2010 · Sperber & Wilson 1986 · Tomasello 2008 · Tuomela 2007
+Clark 1996 · Clark & Chalmers 1998 · Firth 1957 · Gilbert 1990 · Goldberg 2006 · Grice 1957 · Grice 1975 · Harris, R. 1981 · Harris, Z. 1954 · Hopper 1987 · Hutchins 1995 · Mahowald et al. 2024 · Mitchell & Krakauer 2023 · Pardo et al. 2024 · Perak 2017a · Perak 2017b · Schaeffer et al. 2023 · Searle 1995 · Searle 2010 · Sperber & Wilson 1986 · Tomasello 2008 · Tuomela 2007
