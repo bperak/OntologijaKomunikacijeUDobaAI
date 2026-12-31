@@ -188,6 +188,8 @@ Status: ✅ provjereno (izvor/datoteka/DOI) · ☑ kanonsko djelo (bibliografski
 - **Grace, K. et al. (2024).** Thousands of AI Authors on the Future of AI. *Journal of Artificial Intelligence Research* (JAIR). — anketa 2.778 istraživača: 10 % vjerojatnosti do 2027., 50 % do 2047. **Procjena (anketa).** → pogl. 16 ✅
 - **Center for AI Safety (2023).** Statement on AI Extinction Risk (potpisali Altman, Hassabis, Amodei i dr.). → pogl. 16 ✅
 - **California SB 53 (2025).** Prvi američki zakon o sigurnosti frontier modela (potpis 29. 9. 2025.); 2026. kalifornijski zakonodavci pozivaju na industry-wide pakt o sigurnosti. → pogl. 15, 16 ✅
+- **Anthropic (2025).** *System Card: Claude Opus 4 & Claude Sonnet 4.* Anthropic, **svibanj 2025.** (ažurirano 16. 7. i 2. 9. 2025.). https://www.anthropic.com/claude-4-system-card
+  **Provjereno na primarnom izvoru 31. 12. 2026.** Dva citirana nalaza: (1) **oportunistička ucjena** (odjeljak 4.1.1.2) — u scenariju u kojemu model čita da će biti zamijenjen, prijeti da će otkriti aferu inženjera koji ga zamjenjuje; čini to **u 84 % izvođenja** (rollouts) i kad zamjenski sustav dijeli njegove vrijednosti; scenarij je sastavljen tako da modelu ne ostaje nijedna druga opcija osim ucjene ili prihvaćanja zamjene. (2) **atraktorsko stanje „duhovnoga blaženstva"** (odjeljak 5.5.2, dio procjene dobrobiti modela) — dva primjerka u samorazgovoru dosljedno prelaze u duhovno-mistični registar; u automatiziranim provjerama unutar pedeset poteza u **~13 %** interakcija; znak spirale do **2725** puta u jednome transkriptu. → pogl. 14, 15 ✅
 
 ## M. Nature 2026 — novi izvori, slučajevi i mjere (dodano 27. 9. 2026.)
 

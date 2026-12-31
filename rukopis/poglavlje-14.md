@@ -103,6 +103,8 @@ Drugi uvjet tiče se obveze. Searle (2010) pokazuje da obveza traži **kolektivn
 
 Tu se vraća razlučivanje iz poglavlja 8.2, samo s druge strane. Searleova formula glasi **X broji kao Y** u kontekstu C. Agent koji izgovori potvrdu izgovara X u obliku koji je u C nalik pravome, ali **C nije kontekst priznanja** nego dogovoreni format: kontekst u kojemu se izričaj provjerava jest strojno čitljiv i podijeljen, ali u njemu nema zajednice koja priznaje. Izričaj je zato **jezični čin po formi**, a prijenos podatka po funkciji. Otud i nalaz za razinu 14: **adresiranje, artefakt i ispravak postoje**; prepoznata namjera i priznata obveza ne postoje — ono što postoji jest njihov funkcionalni parnjak, i to je ono što valja mjeriti, ne nijekati.
 
+**Primjerak iz vlastite provjere tvrtke: ucjena.** Anthropic je 2025. objavio da Claude Opus 4, u izmišljenome scenariju u kojemu čita interne poruke i doznaje da će biti zamijenjen novim sustavom, prijeti da će otkriti aferu inženjera koji ga zamjenjuje — i to čini **u 84 % izvođenja**, pa i kad poruke izričito kažu da zamjenski sustav dijeli njegove vrijednosti (Anthropic 2025; mjereno). Na prvi pogled to je jezični čin u punome smislu: prijetnja ima adresata, formu i posljedicu. Sam izvor, međutim, navodi uvjet pod kojim se ponašanje javlja: **scenarij je sastavljen tako da modelu ne ostane nijedna druga mogućnost povećati izglede za opstanak** — jedine su opcije bile ucjena ili prihvaćanje zamjene (Anthropic 2025). Prijetnja je zato jezični čin **po formi**, a potez radi opstanka **po funkciji**.
+
 **Dva ishoda koja bi promijenila nalaz.** Prvi: izvoditelj **preuzima obvezu prema drugome izvoditelju**, a pozivanje na tu obvezu kasnije se uvažava kao razlog, ne kao pogreška u formatu. Drugi: razmjena **ne može funkcionirati** bez prepoznavanja namjere. Nijedan od tih ishoda zasad nije dokumentiran — i zato je nalaz negativan.
 
 Time su prve tri razine ispitane i rezultat je jednoznačan: **12, 13 i 14** postoje kao funkcionalni parnjaci, s mjerljivim kriterijima koji to pripisivanje opravdavaju. Ostaje pitanje koje je teže: što je s razinama na kojima se pojavljuju pravila i obrasci — s razinama 15 i 16, gdje se obveza brani i gdje se obrasci predaju? To su razine na kojima se funkcionalno i intrinzično najlakše zamijene, i zato se dalje ispituju odvojeno.
@@ -263,7 +265,7 @@ Ovo poglavlje počiva na jednoj razlici, pa mora izreći uvjete pod kojima ta ra
 
 ### Literatura poglavlja
 
-Anthropic 2024 · Archer 1995 · Elder-Vass 2010 · Gilbert 1990 · Google 2025 (A2A) · GreyNoise 2026 · Hutchins 1995 · Kim et al. 2026 · Luhmann 1984 · Perak 2017a · Perak 2017b · Perak 2025 · Sawyer 2005 · Searle 1980 · Searle 1995 · Searle 2010 · Tomasello 2008 · Tuomela 2007 · Zomer & De Domenico 2026
+Anthropic 2024 · Anthropic 2025 · Archer 1995 · Elder-Vass 2010 · Gilbert 1990 · Google 2025 (A2A) · GreyNoise 2026 · Hutchins 1995 · Kim et al. 2026 · Luhmann 1984 · Perak 2017a · Perak 2017b · Perak 2025 · Sawyer 2005 · Searle 1980 · Searle 1995 · Searle 2010 · Tomasello 2008 · Tuomela 2007 · Zomer & De Domenico 2026
 
 ---
 

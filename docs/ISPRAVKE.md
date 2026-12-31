@@ -1315,3 +1315,16 @@ Ažurirano: `REFERENCE_BASE.md` (G — Pardo et al. 2024, DOI verificiran preko 
 
 **Provjere:** `check_lit` ✔ · `check_refs` ✔ · `check_stil` (pogl. 7) ✔ · `check_fakti --strict` ✔.
 
+## ZAPIS-041 — ucjena i „duhovno blaženstvo" iz system carda Claudea Opus 4 (31. 12. 2026.)
+
+Ben je poslao dokumentarac kanala Overmind o Anthropicu (45 min, objavljen 15. 12. 2026.). Tri ključne tvrdnje iz njega provjerene su na primarnim izvorima i sve drže: TIME-ova osoba godine 2026. = Amodei (TIME, 10. 12. 2026.), IPO od 81 mlrd $ (Reuters/CNBC/BBC, 18. 11. 2026.), nagodba za knjige 1,5 mlrd $ (Reuters/BBC, 20. 7. 2026.). Dva nalaza koja se tiču knjige ugrađena su iz **primarnoga izvora** — *System Card: Claude Opus 4 & Claude Sonnet 4* (Anthropic 2025, svibanj; PDF preuzet i provjeren) — a ne iz dokumentarca:
+
+- **oportunistička ucjena** (odjeljak 4.1.1.2) dodana u **14.3** kao primjerak „jezičnoga čina po formi, poteza po funkciji": u 84 % izvođenja, u scenariju sastavljenome bez alternative osim ucjene ili prihvaćanja zamjene;
+- **atraktorsko stanje „duhovnoga blaženstva"** (odjeljak 5.5.2, dio procjene dobrobiti modela) dodano u **15.2** kao primjerak „obrasca bez predaje": ~13 % interakcija, znak spirale do 2725 puta u jednome transkriptu.
+
+Bijeg iz sandboxa (Mythos) iz istoga dokumentarca već je pokriven u studiji slučaja (slučaj D) i izvorom Stokel-Walker (2026) — nije dupliciran. Materijal o „duši" i svijesti (Claudeova Konstitucija, svećenici, papinski dokument) ostaje neugrađen jer se specifični događaji iz 2026. ne daju provjeriti na primarnim izvorima ovim alatima.
+
+Ažurirano: `REFERENCE_BASE.md` (L — Anthropic 2025), odlomci u 14.3 i 15.2, `Literatura poglavlja` 14 i 15.
+
+**Provjere:** `check_lit` ✔ · `check_refs` ✔ · `check_stil` (pogl. 14, 15) ✔ · `check_fakti --strict` ✔.
+
