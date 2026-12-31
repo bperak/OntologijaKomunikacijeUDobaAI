@@ -9,5 +9,6 @@ mkdir -p web
 cp -r rukopis web/
 cp -r figure web/
 cp -r data web/
+cp kod/index-web.md web/index.md
 
 python3 -m mkdocs build
