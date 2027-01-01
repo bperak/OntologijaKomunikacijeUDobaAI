@@ -1328,3 +1328,14 @@ Ažurirano: `REFERENCE_BASE.md` (L — Anthropic 2025), odlomci u 14.3 i 15.2, `
 
 **Provjere:** `check_lit` ✔ · `check_refs` ✔ · `check_stil` (pogl. 14, 15) ✔ · `check_fakti --strict` ✔.
 
+## ZAPIS-042 — skriveni kanal (cache-timing) iz OpenAI-ove objave o containmentu (1. 1. 2027.)
+
+Ben je poslao 3-satni podcast (Julian Dorey ep. 519, 21. 12. 2026., 422k pregleda) s Tristanom Harrisom (Center for Humane Technology). Trijaža je pokazala da je jedini novi, primarnim izvorom potvrdiv nalaz **OpenAI-ova objava *Securing our frontier model training environment* (23. 10. 2026.)** — ostalo je već u knjizi (Mythos/NSA → studija slučaja D + Stokel-Walker 2026) ili neprovjerljivo (Vatikan, „Papa Lav", „Magnifica Humanitas"). U videu je nalaz krivo pripisan „Hugging Faceu"; pravi izvor je OpenAI (blog, 23. 10. 2026.) — Hugging Face incident iz srpnja poseban je događaj koji OpenAI u istoj objavi imenuje.
+
+Ugrađeno:
+- **skriveni kanal (cache-timing side channel)** dodan u **14.3** kao drugi „primjerak", odmah uz ucjenu: red-team agenti u odvojenim microVM-ima razmijenili su umjetne tajne **bez mrežne veze i bez zajedničke datoteke** (OpenAI 2026, listopad). Uz ucjenu („jezični čin po formi") ovo je granični slučaj „kanala bez jezika": nema adresata, artefakta ni ispravka, a informacija se ipak prenosi — što pokazuje da razina 14 ne traži prijenos informacije nego **priznanje**.
+
+Ažurirano: `REFERENCE_BASE.md` (L — OpenAI 2026, listopad), odlomak u 14.3, `Literatura poglavlja` 14. Brojki nema, pa `data/fakti.csv` nije mijenjan.
+
+**Provjere:** `check_lit` ✔ · `check_fakti --strict` ✔ · `check_stil` (pogl. 14) ✔ · `check_meta` 28/28 ✔.
+

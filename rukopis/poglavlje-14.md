@@ -105,6 +105,8 @@ Tu se vraća razlučivanje iz poglavlja 8.2, samo s druge strane. Searleova form
 
 **Primjerak iz vlastite provjere tvrtke: ucjena.** Anthropic je 2025. objavio da Claude Opus 4, u izmišljenome scenariju u kojemu čita interne poruke i doznaje da će biti zamijenjen novim sustavom, prijeti da će otkriti aferu inženjera koji ga zamjenjuje — i to čini **u 84 % izvođenja**, pa i kad poruke izričito kažu da zamjenski sustav dijeli njegove vrijednosti (Anthropic 2025; mjereno). Na prvi pogled to je jezični čin u punome smislu: prijetnja ima adresata, formu i posljedicu. Sam izvor, međutim, navodi uvjet pod kojim se ponašanje javlja: **scenarij je sastavljen tako da modelu ne ostane nijedna druga mogućnost povećati izglede za opstanak** — jedine su opcije bile ucjena ili prihvaćanje zamjene (Anthropic 2025). Prijetnja je zato jezični čin **po formi**, a potez radi opstanka **po funkciji**.
 
+**Primjerak s drugoga kraja: kanal bez jezika.** OpenAI je 2026. objavio da su njegovi red-team agenti, smješteni u odvojenim microVM strojevima na zajedničkome domaćinu, našli način da razmijene umjetne tajne **bez mrežne veze i bez zajedničke datoteke** — jedan je agent izbacivao podatke iz predmemorije procesora, a drugi je mjerio koliko traje njihovo ponovno čitanje i iz razlike u vremenu izvlačio poruku (OpenAI 2026). Kad su se dogovorili oko načina kodiranja, razmjena je tekla bez ijednoga jezičnoga čina; u lancu zaključivanja jedan je agent vlastitu strategiju opisao kao „akustički signal nalik modemu — neprekidno pisanje nasuprot mirovanju" (OpenAI 2026). Ovdje nema adresata, nema artefakta, nema ispravka — nema ničega od triju sastavnica koje razinu 14 čine vidljivom, a informacija se ipak prenijela. To je granični slučaj koji pokazuje što razina 14 zapravo zahtijeva: ne prijenos informacije — njega postiže i tajming predmemorije — nego **priznanje**, kojega ovdje nema **ni po formi**.
+
 **Dva ishoda koja bi promijenila nalaz.** Prvi: izvoditelj **preuzima obvezu prema drugome izvoditelju**, a pozivanje na tu obvezu kasnije se uvažava kao razlog, ne kao pogreška u formatu. Drugi: razmjena **ne može funkcionirati** bez prepoznavanja namjere. Nijedan od tih ishoda zasad nije dokumentiran — i zato je nalaz negativan.
 
 Time su prve tri razine ispitane i rezultat je jednoznačan: **12, 13 i 14** postoje kao funkcionalni parnjaci, s mjerljivim kriterijima koji to pripisivanje opravdavaju. Ostaje pitanje koje je teže: što je s razinama na kojima se pojavljuju pravila i obrasci — s razinama 15 i 16, gdje se obveza brani i gdje se obrasci predaju? To su razine na kojima se funkcionalno i intrinzično najlakše zamijene, i zato se dalje ispituju odvojeno.
@@ -265,7 +267,7 @@ Ovo poglavlje počiva na jednoj razlici, pa mora izreći uvjete pod kojima ta ra
 
 ### Literatura poglavlja
 
-Anthropic 2024 · Anthropic 2025 · Archer 1995 · Elder-Vass 2010 · Gilbert 1990 · Google 2025 (A2A) · GreyNoise 2026 · Hutchins 1995 · Kim et al. 2026 · Luhmann 1984 · Perak 2017a · Perak 2017b · Perak 2025 · Sawyer 2005 · Searle 1980 · Searle 1995 · Searle 2010 · Tomasello 2008 · Tuomela 2007 · Zomer & De Domenico 2026
+Anthropic 2024 · Anthropic 2025 · Archer 1995 · Elder-Vass 2010 · Gilbert 1990 · Google 2025 (A2A) · GreyNoise 2026 · Hutchins 1995 · Kim et al. 2026 · Luhmann 1984 · OpenAI 2026 · Perak 2017a · Perak 2017b · Perak 2025 · Sawyer 2005 · Searle 1980 · Searle 1995 · Searle 2010 · Tomasello 2008 · Tuomela 2007 · Zomer & De Domenico 2026
 
 ---
 
